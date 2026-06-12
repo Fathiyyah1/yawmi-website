@@ -1,0 +1,3 @@
+# Static site — just publish the files in this folder, no build step.
+[build]
+  publish = "."
